@@ -3,51 +3,47 @@
     {
       "name": "SeaDex",
       "query": "/^SeaDex(?: Best)?$/",
-      "fields": [
-        "seadex"
-      ]
+      "fields": ["seadex"]
+    },
+    {
+      "name": "Japanese Audio",
+      "query": "/\\bjapanese\\b/",
+      "fields": ["languages"]
+    },
+    {
+      "name": "English Dub",
+      "query": "/\\benglish\\b/",
+      "fields": ["languages"]
     },
     {
       "name": "T1",
       "query": "/^(BD T1|Web T1|Remux T1|UHD Bluray T1|HD Bluray T1|Asian T1)$/",
-      "fields": [
-        "rseMatched"
-      ]
+      "fields": ["rseMatched"]
     },
     {
       "name": "T2",
       "query": "/^(BD|Web|Remux|UHD Bluray|HD Bluray|Asian) T2$/",
-      "fields": [
-        "rseMatched"
-      ]
+      "fields": ["rseMatched"]
     },
     {
       "name": "T3",
       "query": "/^(BD|Web|Remux|UHD Bluray|HD Bluray|Asian) T3$/",
-      "fields": [
-        "rseMatched"
-      ]
+      "fields": ["rseMatched"]
     },
     {
       "name": "T4",
       "query": "/^(BD|Web) T4$/",
-      "fields": [
-        "rseMatched"
-      ]
+      "fields": ["rseMatched"]
     },
     {
       "name": "Debrid",
       "query": "/^(realdebrid|alldebrid|premiumize|debridlink|torbox|offcloud|easydebrid|pikpak|putio)$/",
-      "fields": [
-        "service"
-      ]
+      "fields": ["service"]
     },
     {
       "name": "Usenet",
       "query": "/^(aiostreams|easynews|nzbdav|altmount|nntp|stremthru_newz)$/",
-      "fields": [
-        "service"
-      ]
+      "fields": ["service"]
     }
   ]
 }
