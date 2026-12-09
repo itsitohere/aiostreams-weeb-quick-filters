@@ -29,8 +29,13 @@ Adds 10 weeb-approved (me lmao) quick filter pills to the AIOStreams stream list
 ## Setup
 
 1. Import Tamtaro's Complete SEL Setup first, so your RSEs use the tier naming above. In AIOStreams: About → Get Started → Browse a Setup → Tamtaro Complete SEL Setup.
-2. In AIOStreams, open Settings → Playback → Versions, press Import under quick filters and paste the contents of [`list.json`](list.json).
-3. Save, then open a title. The buttons show up above the streams.
+2. In AIOStreams, open Settings → Playback → Versions → Quick filters and add the pack in one of these ways:
+   - **Browse the community**, find **SeaDex & Tier Filters** and press **Add**.
+   - Paste `https://cdn.jsdelivr.net/gh/itsitohere/aiostreams-weeb-quick-filters@main/list.json` under **Packs** and press **Add**.
+   - Or import the contents of [`list.json`](list.json) as your own filters, if you want to edit them.
+
+   A pack added either of the first two ways stays up to date when the filters change. Imported filters don't.
+3. Open a title. The buttons show up above the streams.
 
 ## What to expect
 
