@@ -7,17 +7,17 @@
     },
     {
       "name": "Japanese Audio",
-      "query": "/\\bjapanese\\b/",
+      "query": "/^(japanese|dual audio)$|^$/",
       "fields": ["languages"]
     },
     {
       "name": "English Dub",
-      "query": "/\\benglish\\b/",
+      "query": "/^(english|dual audio|dubbed)$/",
       "fields": ["languages"]
     },
     {
       "name": "T1",
-      "query": "/^(BD T1|Web T1|Remux T1|UHD Bluray T1|HD Bluray T1|Asian T1)$/",
+      "query": "/^(BD|Web|Remux|UHD Bluray|HD Bluray|Asian) T1$/",
       "fields": ["rseMatched"]
     },
     {
@@ -36,8 +36,13 @@
       "fields": ["rseMatched"]
     },
     {
+      "name": "T5+",
+      "query": "/^(BD|Web) T[5-8]$/",
+      "fields": ["rseMatched"]
+    },
+    {
       "name": "Debrid",
-      "query": "/^(realdebrid|alldebrid|premiumize|debridlink|torbox|offcloud|easydebrid|pikpak|putio)$/",
+      "query": "/^(realdebrid|alldebrid|premiumize|debridlink|torbox|offcloud|easydebrid|debrider|pikpak|putio|seedr)$/",
       "fields": ["service"]
     },
     {
