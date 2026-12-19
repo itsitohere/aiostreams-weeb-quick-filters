@@ -46,3 +46,4 @@ Or paste `https://cdn.jsdelivr.net/gh/itsitohere/aiostreams-weeb-quick-filters@m
 - [Viren070](https://github.com/Viren070/AIOStreams), the **GOAT**, for AIOStreams
 - [Tamtaro](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) for the Complete SEL Setup
 - [Vidhin05](https://github.com/Vidhin05/Releases-Regex) for the Releases-Regex tier patterns
+- **Claude** (Anthropic) for helping write the filters and this README
